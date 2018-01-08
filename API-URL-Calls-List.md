@@ -60,7 +60,7 @@ General parameter and miscellaneous definitions:
     * Returns: Array checkouts with status (3, "completed")
     * Roll: Master
 # Admin
-* ```GET /admin/getTeamAsAdmin```
+* ```GET /admin/getTeam```
     * Parameters: ```auth``` (admin auth code), ```code``` or ```ownerEmail``` or ```secret``` or ```number``` (number may not always work, it's dependent on if the team has synced with the server before)
     * Returns: the requested team model
 * ```GET /admin/createTeam```
