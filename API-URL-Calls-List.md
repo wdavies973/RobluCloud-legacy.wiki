@@ -14,3 +14,29 @@
 * ```POST /teams/pushUI```
     * Parameters: ```string``` containing serialized, compressed ```RUI``` model
     * Returns: none
+# Checkouts
+* ```POST /teams/init```
+    * Description: Sets all the parameters to the team model, updates its timestamp, and sets the team model to active
+    * Parameters: ```code```, ```number``` (FRC team number), ```active_event_name```, ```form```, ```ui```
+    * For roll: Roblu Master
+* ```GET /teams/purge```
+    * Description: Tells the server to stop managing the event
+    * Parameters: ```code```
+* ```POST /checkouts/pushMetaChanges```
+    * Parameters: ```code```, ```id``` (checkout's id to modify), ```status``` (status integer), ```nameTag```, ```time``` will be updated automatically
+    * Returns: none
+* ```GET /checkouts/pullCheckoutsMeta```
+    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
+    * Returns: Array checkouts models only with the ```content``` variable removed
+* ```POST /checkouts/pushCheckouts```
+    * Parameters: ```code```, ```status```, ```nameTag```, ```time```, ```content```
+    * Returns: none
+* ```GET /checkouts/pullCheckouts```
+    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
+    * Returns: Array checkouts models
+* ```GET /checkouts/pullCompletedCheckouts```
+    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
+    * Returns: Array checkouts with status (3, "completed")
+
+
+    
