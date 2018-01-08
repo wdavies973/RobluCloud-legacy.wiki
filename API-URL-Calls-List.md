@@ -23,11 +23,11 @@ General parameter and miscellaneous definitions:
     * Returns: newly regenerated code for the team
     * Roll: Master
 * ```POST /teams/pushForm```
-    * Parameters: ```string``` containing serialized, compressed ```RForm``` model
+    * Parameters: ```content``` containing serialized, compressed ```RForm``` model
     * Returns: none
     * Roll: Master
 * ```POST /teams/pushUI```
-    * Parameters: ```string``` containing serialized, compressed ```RUI``` model
+    * Parameters: ```content``` containing serialized, compressed ```RUI``` model
     * Returns: none
     * Roll: Master
 # Checkouts
