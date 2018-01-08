@@ -47,6 +47,19 @@ General parameter and miscellaneous definitions:
 * ```GET /checkouts/pullCompletedCheckouts```
     * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
     * Returns: Array checkouts with status (3, "completed")
+# Admin
+* ```GET /admin/getTeamAsAdmin```
+    * Parameters: ```auth``` (admin auth code), ```code``` or ```ownerEmail``` or ```secret``` or ```number``` (number may not always work, it's dependent on if the team has synced with the server before)
+    * Returns: the requested team model
+* ```GET /admin/createTeam```
+    * Parameters: ```auth```, ```email```, ```secret```, ```official_name```
+    * Returns: none
+* ```GET /admin/deleteTeam```
+    * Parameters: ```auth```, ```ownerEmail``` or ```official_name```
+    * Returns: none
+* ```GET /admin/regenerateCode```
+    * Parameters: ```auth```, ```code``` or ```official_name``` or ``ownerEmail```
+    * Returns: new team code
 
 
     
