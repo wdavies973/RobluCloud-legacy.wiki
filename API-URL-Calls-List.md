@@ -40,7 +40,7 @@ General parameter and miscellaneous definitions:
     * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
     * Returns: Array checkouts models only with the ```content``` variable removed
 * ```POST /checkouts/pushCheckouts```
-    * Parameters: ```code```, ```status```, ```nameTag```, ```time```, ```content```
+    * Parameters: ```code```, array of ```RCheckout``` models
     * Returns: none
 * ```GET /checkouts/pullCheckouts```
     * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
