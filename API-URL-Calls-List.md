@@ -59,7 +59,7 @@ General parameter and miscellaneous definitions:
     * Parameters: ```auth```, ```ownerEmail``` or ```official_name```
     * Returns: the deleted team
 * ```GET /admin/regenerateCode```
-    * Parameters: ```auth```, ```code``` or ```official_name``` or ``ownerEmail```
+    * Parameters: ```auth```, ```code``` or ```official_name``` or ```ownerEmail```
     * Returns: new team code
 
 
