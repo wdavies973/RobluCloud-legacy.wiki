@@ -6,7 +6,7 @@ General parameter and miscellaneous definitions:
 * ```time``` generally refers to the milliseconds UNIX time stamp of the last successful sync, if the server's internal time stamp is greater than the ```time``` parameter, it will return updated information, otherwise, nothing will be returned. Note: the server will divide every milliseconds time stamp by 1000 to get seconds so it doesn't need to store as big of numbers.
 * Parameters should be added to the end of the server's IP address, the official cloud IP address is: ```"http://ec2-13-59-164-241.us-east-2.compute.amazonaws.com/```. See the ```/sync/cloud/API``` in Roblu Scouter to see a working Java implementation of the Roblu Cloud API.
 * All ```content``` parameters should contain serialized Java classes compressed with Google Snappy.
-* ```auth``` is the unique random string used to identify server admins that have elevated privledges
+* ```auth``` is the unique random string used to identify server admins that have elevated privileges
 
 
 # Teams
