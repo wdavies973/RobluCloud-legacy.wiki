@@ -54,10 +54,10 @@ General parameter and miscellaneous definitions:
     * Returns: the requested team model
 * ```GET /admin/createTeam```
     * Parameters: ```auth```, ```email```, ```secret```, ```official_name```
-    * Returns: none
+    * Returns: the newly created team
 * ```GET /admin/deleteTeam```
     * Parameters: ```auth```, ```ownerEmail``` or ```official_name```
-    * Returns: none
+    * Returns: the deleted team
 * ```GET /admin/regenerateCode```
     * Parameters: ```auth```, ```code``` or ```official_name``` or ``ownerEmail```
     * Returns: new team code
