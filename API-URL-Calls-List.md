@@ -1,3 +1,13 @@
+# Information
+All calls to the server should be made using an ```HttpConnection``` with URL parameters.
+
+General parameter and miscellaneous definitions:
+* ```code``` is the unique string used to identify teams, it's a secret code that only team members should use, it determines which team's data should be modified in the requests below.
+* ```time``` generally refers to the milliseconds UNIX time stamp of the last successful sync, if the server's internal time stamp is greater than the ```time``` parameter, it will return updated information, otherwise, nothing will be returned. Note: the server will divide every milliseconds time stamp by 1000 to get seconds so it doesn't need to store as big of numbers.
+* Parameters should be added to the end of the server's IP address, the official cloud IP address is: ```"http://ec2-13-59-164-241.us-east-2.compute.amazonaws.com/```. See the ```/sync/cloud/API``` in Roblu Scouter to see a working Java implementation of the Roblu Cloud API.
+* All ```content``` parameters should contain serialized Java classes compressed with Google Snappy.
+
+
 # Teams
 * ```GET /teams/getTeam```
     * Parameters: ```code```, ```time``` (ms) (optional), if the ```time``` parameter is included, the team model will only be returned if it has a greater timestamp than the ```time``` parameter.
