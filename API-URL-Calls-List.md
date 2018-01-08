@@ -44,7 +44,7 @@ General parameter and miscellaneous definitions:
     * Returns: none
     * Roll: Scouter & Master
 * ```POST /checkouts/pushCheckouts```
-    * Parameters: ```code```, array of ```RCheckout``` models
+    * Parameters: ```code```, ```content``` array of ```RCheckout``` models
     * Returns: none
     * Roll: Scouter
 * ```GET /checkouts/pullCheckoutsMeta```
