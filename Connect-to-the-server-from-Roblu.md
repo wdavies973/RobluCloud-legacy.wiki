@@ -31,11 +31,11 @@ General parameter and miscellaneous definitions:
     * Returns: none
     * Roll: Master
 # Checkouts
-* ```POST /teams/init```
+* ```POST /checkouts/init```
     * Description: Sets all the parameters to the team model, updates its timestamp, and sets the team model to active
     * Parameters: ```code```, ```number``` (FRC team number), ```active_event_name```, ```form```, ```ui```
     * Roll: Master
-* ```GET /teams/purge```
+* ```GET /checkouts/purge```
     * Description: Tells the server to stop managing the event
     * Parameters: ```code```
     * Roll: Master
