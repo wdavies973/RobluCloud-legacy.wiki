@@ -17,7 +17,7 @@
     * ```sudo apt-get upgrade```
     * ```sudo iptables -A INPUT -p tcp --dport 1337 -j ACCEPT```
     * ```sudo apt-get install nodejs```
-* Install Postgres (database)
+* Install Postgresql (database)
     * ```sudo apt-get install postgresql```
     * ```sudo ln -s /usr/bin/nodejs /usr/bin/node```
     * ```sudo su postgres```
