@@ -1,6 +1,8 @@
 # Information
 All calls to the server should be made using an ```HttpConnection``` with URL parameters.
 
+A Java implementation of this API is available at: https://github.com/wdavies973/RobluCloud-API
+
 General parameter and miscellaneous definitions:
 * ```code``` is the unique string used to identify teams, it's a secret code that only team members should use, it determines which team's data should be modified in the requests below.
 * ```time``` generally refers to the milliseconds UNIX time stamp of the last successful sync, if the server's internal time stamp is greater than the ```time``` parameter, it will return updated information, otherwise, nothing will be returned. Note: the server will divide every milliseconds time stamp by 1000 to get seconds so it doesn't need to store as big of numbers.
