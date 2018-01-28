@@ -1,6 +1,6 @@
 ### Supported Platforms
 -Linux (Ubuntu is recommended, you can use a virtual box if you want)  
--Raspberry PI works well
+-Raspberry PI
 ### Ports to forward on your router
 * TCP 80
 * TCP 8080
