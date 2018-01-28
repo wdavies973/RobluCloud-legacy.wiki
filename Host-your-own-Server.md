@@ -58,7 +58,7 @@
     * ```psql```
     * ```\connect production_database```
     * Checkouts: ```SELECT * FROM checkouts;```
-    * Teams: ```SELECT * FROM teams;```
+    * Teams: ```SELECT code, official_team_name, owner_email, secret, number, active_event_name, last_content_edit, active FROM teams;```
     * Admins: ```SELECT * FROM Admin;```
 * Backup / Restore database:
     * Backup: ```pg_dumpall > all.sql```
