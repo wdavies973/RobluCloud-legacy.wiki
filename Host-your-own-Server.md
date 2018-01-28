@@ -45,7 +45,7 @@
 ### Managing the server
 * To launch:
     * ```cd RobluCloud```
-    * ```sudo pm2 start app.js -x -- --prod
+    * ```sudo pm2 start app.js -x -- --prod```
 * To stop:
     * ```sudo pm2 kill```
 * To view data within the database:
