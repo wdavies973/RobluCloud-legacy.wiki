@@ -39,7 +39,7 @@
     * ```sudo su postgres```
     * ```psql```
     * ```\connect production_database```
-    * ```INSERT INTO admin (auth) VALUES ('auth-string');```
+    * ```INSERT INTO admin (auth) VALUES ('auth-string');``` This auth string should be provided to the Java RobluCloud API to make any requests in the ```AdminRequest``` class
 * Test launch
     * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
 ### Managing the server
