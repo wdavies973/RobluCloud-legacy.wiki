@@ -56,7 +56,7 @@
 * To view data within the database:
     * ```sudo su postgres```
     * ```psql```
-    * ```\connect production_database```
+    * ```\connect production_database;```
     * Checkouts: ```SELECT * FROM checkouts;```
     * Teams: ```SELECT code, official_team_name, owner_email, secret, number, active_event_name, last_content_edit, active FROM teams;```
     * Admins: ```SELECT * FROM Admin;```
