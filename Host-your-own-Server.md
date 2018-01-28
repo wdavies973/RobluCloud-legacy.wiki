@@ -62,3 +62,7 @@
 * Backup / Restore database:
     * Backup: ```pg_dumpall > all.sql```
     * Restore: ```psql -f all.sql```
+* To update the server:
+    * Make sure to stop the server: ```sudo pm2 kill```
+    * ```cd RobluCloud```
+    * ```sudo git pull```
