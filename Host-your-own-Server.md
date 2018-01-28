@@ -35,13 +35,14 @@
     * ```sudo npm install asyncawait --save```
     * ```sudo npm install bcrypt-nodejs --save```
     * ```sudo npm install ejs --save```
+    * ```sudo npm install async-handler --save```
+* Test launch (You MUST do this, this command generates the database tables)
+    * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
 * Creating an Admin account on the server
     * ```sudo su postgres```
     * ```psql```
     * ```\connect production_database```
     * ```INSERT INTO admin (auth) VALUES ('auth-string');``` This auth string should be provided to the Java RobluCloud API to make any requests in the ```AdminRequest``` class
-* Test launch
-    * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
 ### Managing the server
 * To launch:
     * ```cd RobluCloud```
