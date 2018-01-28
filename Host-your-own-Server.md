@@ -1,5 +1,5 @@
 ### Supported Platforms
--Ubuntu is currently the only tested and recommended software platform.
+-Ubuntu is currently the only tested and recommended software platform.  
 -You can run Ubuntu on a PC, Amazon AWS server, Raspberry PI, or virtual box, and Roblu Cloud should still work fine.
 ### Ports to forward on your router
 * TCP 80
