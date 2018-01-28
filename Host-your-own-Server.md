@@ -38,6 +38,7 @@
     * ```sudo npm install async-handler --save```
     * ```sudo npm install skipper --save```
     * ```sudo npm install sails-postgresql --save```
+    * ```npm install connect-redis@~3.0.2 --save --save-exact```
     * ```sudo npm install```
 * Test launch (You MUST do this, this command generates the database tables)
     * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
