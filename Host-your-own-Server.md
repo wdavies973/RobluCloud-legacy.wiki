@@ -25,7 +25,7 @@
     * ```create database production_database;```
     * ```CREATE ROLE ubuntu;```
     * ```ALTER ROLE ubuntu WITH LOGIN;```
-    * ```ALTER USER ubuntu PASSWORD <your unique password>;```
+    * ```ALTER USER ubuntu PASSWORD 'underpressure';```
     * ```\q``` to exit postgres
     * ```exit``` to return to main user
 * Install the following Node models:
