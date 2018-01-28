@@ -22,12 +22,18 @@
     * ```\q``` to exit postgres
     * ```exit``` to return to main user
 * Install the following Node models:
+    * ```sudo chown -R $USER /usr/local/```
     * ```sudo apt-get update```
     * ```sudo apt-get install npm```
+    * ```sudo npm -g install sails```
     * ```curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -```
     * ```sudo apt-get install -y nodejs```
     * ```sudo npm install asyncawait --save```
     * ```sudo npm install bcrypt-nodejs --save```
     * ```sudo npm install ejs --save```
-
+* Creating an Admin account on the server
+    * ```sudo su postgres```
+    * ```psql```
+    * ```\connect <database name>```
+    * ```INSERT INTO admin (auth) VALUES ('auth-string');```
 
