@@ -13,7 +13,7 @@ General parameter and miscellaneous definitions:
 
 # Teams
 * ```GET /teams/getTeam```
-    * Parameters: ```code```, ```time``` (ms) (optional), if the ```time``` parameter is included, the team model will only be returned if it has a greater timestamp than the ```time``` parameter.
+    * Parameters: ```code```
     * Returns: Team model (```FRC number```, ```active_event_name```, ```last_ui_edit```, ```last_edit```, ```active```, ```form```, ```ui```)
     * Roll: Scouter
 * ```GET /teams/isActive```
@@ -63,16 +63,16 @@ General parameter and miscellaneous definitions:
     * Roll: Master
 # Admin
 * ```GET /admin/getTeam```
-    * Parameters: ```auth``` (admin auth code), ```code``` or ```ownerEmail``` or ```secret``` or ```number``` (number may not always work, it's dependent on if the team has synced with the server before)
+    * Parameters: ```auth```, ```ownerEmail```
     * Returns: the requested team model
 * ```GET /admin/createTeam```
-    * Parameters: ```auth```, ```email```, ```secret```, ```official_name```
+    * Parameters: ```auth```, ```ownerEmail```, ```secret```, ```officialName```
     * Returns: the newly created team
 * ```GET /admin/deleteTeam```
-    * Parameters: ```auth```, ```ownerEmail``` or ```official_name```
+    * Parameters: ```auth```, ```ownerEmail```, ```officialName```
     * Returns: the deleted team
 * ```GET /admin/regenerateCode```
-    * Parameters: ```auth```, ```code``` or ```official_name``` or ```ownerEmail```
+    * Parameters: ```auth```, ```officialName```, ```ownerEmail```
     * Returns: new team code
 
 
