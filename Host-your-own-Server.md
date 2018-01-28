@@ -36,6 +36,9 @@
     * ```sudo npm install bcrypt-nodejs --save```
     * ```sudo npm install ejs --save```
     * ```sudo npm install async-handler --save```
+    * ```sudo npm install skipper --save```
+    * ```sudo npm install sails-postgresql --save```
+    * ```sudo npm install```
 * Test launch (You MUST do this, this command generates the database tables)
     * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
 * Creating an Admin account on the server
