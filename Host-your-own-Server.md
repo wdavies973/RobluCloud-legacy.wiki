@@ -1,0 +1,60 @@
+### Supported Platforms
+-Linux (Ubuntu is recommended, you can use a virtual box if you want)  
+-Raspberry PI works well
+### Ports to forward on your router
+* TCP 80
+* TCP 8080
+* TCP 22
+* TCP 1337
+* TCP 1337
+### Installation
+* Use PuTTTY to SSH into your server. If you don't know how to do this, check out a tutorial.
+* Make sure git is installed: ```sudo apt-get install git```
+* Clone RobluCloud: ```git clone https://github.com/wdavies973/RobluCloud```
+* Enter the following commands:
+    * ```cd RobluCloud``` This is of critical importance, ALWAYS stay in this directory
+    * ```sudo apt-get update```
+    * ```sudo apt-get upgrade```
+    * ```sudo iptables -A INPUT -p tcp --dport 1337 -j ACCEPT```
+    * ```sudo apt-get install nodejs```
+* Install Postgres (database)
+    * ```sudo apt-get install postgresql```
+    * ```sudo ln -s /usr/bin/nodejs /usr/bin/node```
+    * ```sudo su postgres```
+    * ```psql```
+    * ```create database production_database;```
+    * ```CREATE ROLE ubuntu;```
+    * ```ALTER ROLE ubuntu WITH LOGIN;```
+    * ```ALTER USER ubuntu PASSWORD <your unique password>;```
+    * ```\q``` to exit postgres
+    * ```exit``` to return to main user
+* Install the following Node models:
+    * ```sudo apt-get install npm```
+    * ```sudo npm install pm2 -g```
+    * ```sudo npm -g install sails```
+    * ```sudo npm install asyncawait --save```
+    * ```sudo npm install bcrypt-nodejs --save```
+    * ```sudo npm install ejs --save```
+* Creating an Admin account on the server
+    * ```sudo su postgres```
+    * ```psql```
+    * ```\connect production_database```
+    * ```INSERT INTO admin (auth) VALUES ('auth-string');```
+* Test launch
+    * Type ```sudo sails lift```, if no errors appear, your server is correctly configured. Press CTRL + C to cancel the sudo sails lift and proceed to the next section
+### Managing the server
+* To launch:
+    * ```cd RobluCloud```
+    * ```sudo pm2 start app.js -x -- --prod
+* To stop:
+    * ```sudo pm2 kill```
+* To view data within the database:
+    * ```sudo su postgres```
+    * ```psql```
+    * ```\connect production_database```
+    * Checkouts: ```SELECT * FROM checkouts;```
+    * Teams: ```SELECT * FROM teams;```
+    * Admins: ```SELECT * FROM Admin;```
+* Backup / Restore database:
+    * Backup: ```pg_dumpall > all.sql```
+    * Restore: ```psql -f all.sql```
