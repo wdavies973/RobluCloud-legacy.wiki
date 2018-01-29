@@ -41,17 +41,9 @@ General parameter and miscellaneous definitions:
     * Description: Tells the server to stop managing the event
     * Parameters: ```code```
     * Roll: Master
-* ```POST /checkouts/pushMetaChanges```
-    * Parameters: ```code```, ```content``` array of ```RCheckout``` models, with the team variable (scouting data) stripped
-    * Returns: none
-    * Roll: Scouter & Master
 * ```POST /checkouts/pushCheckouts```
     * Parameters: ```code```, ```content``` array of ```RCheckout``` models
     * Returns: none
-    * Roll: Scouter
-* ```GET /checkouts/pullCheckoutsMeta```
-    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
-    * Returns: Array checkouts models only with the ```content``` variable removed
     * Roll: Scouter
 * ```GET /checkouts/pullCheckouts```
     * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
