@@ -6,7 +6,6 @@
 * TCP 8080
 * TCP 22
 * TCP 1337
-* TCP 1337
 ### Installation
 * Use PuTTTY to SSH into your server. If you don't know how to do this, check out a tutorial.
 * Make sure git is installed: ```sudo apt-get install git```
