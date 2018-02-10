@@ -14,6 +14,7 @@
     * ```cd RobluCloud``` This is of critical importance, ALWAYS stay in this directory
     * ```sudo apt-get update```
     * ```sudo apt-get upgrade```
+    * ```hostname```, then set hostname to ```127.0.0.1```
     * ```sudo iptables -A INPUT -p tcp --dport 1337 -j ACCEPT```
     * ```sudo apt-get install nodejs```
 * Install Postgresql (database)
