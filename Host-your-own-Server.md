@@ -46,7 +46,10 @@
     * ```sudo su postgres```
     * ```psql```
     * ```\connect production_database```
-    * ```INSERT INTO admin (auth) VALUES ('auth-string');``` This auth string should be provided to the Java RobluCloud API to make any requests in the ```AdminRequest``` class
+    * ```INSERT INTO admin (auth) VALUES ('auth-string');``` This auth string should be provided to the Java RobluCloud 
+API to make any requests in the ```AdminRequest``` class
+* Creating a team on the server (to obtain a team code)
+    * Paste the following URL in any web browser: ```[your-server-ip]/admin/createTeam?auth=[your-auth-code]&ownerEmail=[your-email-address]&officialName=[your-team-number]&code=[your-desired-team-code]
 ### Managing the server
 * To launch:
     * ```cd RobluCloud```
