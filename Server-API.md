@@ -52,7 +52,7 @@ General parameter and miscellaneous definitions:
     * Parameters:
         * ```code``` - The team code, for authentication
         * ```teamNumber``` (Optional) - If the team has opted in, the teamNumber may be used to obtain read-only data instead of ```code```.
-        * ```pullAll``` (Optional) - set to true to return all checkouts regardless of timestamp (```syncID``` is not required if this parameter is provided)
+        * ```pullAll``` (Optional) - set to true to return all checkouts regardless of timestamp (```syncIDs``` is not required if this parameter is provided)
         * ```syncIDs``` - A serialized array of checkout ID and their corresponding timestamp (the last time they were pulled). Look [here](https://github.com/wdavies973/RobluScouter/blob/8ea6a25a9fa98f1be828e74d4599335c7d136809/app/src/main/java/com/cpjd/robluscouter/sync/SyncHelper.java#L211) for the proper serialization technique. 
     * [Example return](https://pastebin.com/rF2sTtFA)
     * Used by: Roblu Scouter
