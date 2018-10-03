@@ -38,25 +38,31 @@ General parameter and miscellaneous definitions:
     * Parameters: ```code```, ```number``` (FRC team number), ```active_event_name```, ```form```, ```ui```
     * Roll: Master
 * ```GET /checkouts/purge```
-    * Description: Tells the server to stop managing the event
-    * Parameters: ```code```
-    * Roll: Master
+    * Description: Tells the server to stop managing the event, the event will be deleted, and all Roblu Scouters will be cleared
+    * Parameters: ```code``` - Team code, for authentication
+    * Used by: Roblu Master
 * ```POST /checkouts/pushCheckouts```
-    * Parameters: ```code```, ```content``` array of ```RCheckout``` models
+    * Parameters: 
+         * ```code``` - Team code, for authentication
+         * ```content``` serialized array of ```RCheckout``` models
     * Returns: nothing
     * Used by: Roblu Scouter
 * ```GET /checkouts/pullCheckouts```
+    * Pulls a list of checkouts on the server, filtered by timestamp
     * Parameters:
         * ```code``` - The team code, for authentication
-        * ```teamNumber``` - If the team has opted in, the teamNumber may be used to obtain read-only data.
-        * ```pullAll``` - set to true to return all checkouts regardless of timestamp
-        * ```syncID``` - A serialized array of checkout ID and their corresponding timestamp (the last time they were pulled). Look [here](https://github.com/wdavies973/RobluScouter/blob/8ea6a25a9fa98f1be828e74d4599335c7d136809/app/src/main/java/com/cpjd/robluscouter/sync/SyncHelper.java#L211) for the proper serialization technique. 
+        * ```teamNumber``` (Optional) - If the team has opted in, the teamNumber may be used to obtain read-only data instead of ```code```.
+        * ```pullAll``` (Optional) - set to true to return all checkouts regardless of timestamp (```syncID``` is not required if this parameter is provided)
+        * ```syncIDs``` - A serialized array of checkout ID and their corresponding timestamp (the last time they were pulled). Look [here](https://github.com/wdavies973/RobluScouter/blob/8ea6a25a9fa98f1be828e74d4599335c7d136809/app/src/main/java/com/cpjd/robluscouter/sync/SyncHelper.java#L211) for the proper serialization technique. 
     * [Example return](https://pastebin.com/rF2sTtFA)
     * Used by: Roblu Scouter
 * ```GET /checkouts/pullCompletedCheckouts```
-    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
-    * Returns: Array checkouts with status (3, "completed")
-    * Roll: Master
+    * Pulls a list of checkouts from the server, filtered by timestamp & status (=completed)
+    * Parameters:
+        * ```code```- The team code, for authentication
+        * ```syncIDs``` - A serialized array of checkout ID and their corresponding timestamp (the last time they were pulled). Look [here](https://github.com/wdavies973/RobluScouter/blob/8ea6a25a9fa98f1be828e74d4599335c7d136809/app/src/main/java/com/cpjd/robluscouter/sync/SyncHelper.java#L211) for the proper serialization technique. 
+    * Returns: The same as ```checkouts/pullCheckouts``` except checkouts have a status like: (3, "completed")
+    * Usedy by: Roblu Master
 # Admin
 * ```GET /admin/getTeam```
     * Parameters: ```auth```, ```ownerEmail```
