@@ -43,12 +43,16 @@ General parameter and miscellaneous definitions:
     * Roll: Master
 * ```POST /checkouts/pushCheckouts```
     * Parameters: ```code```, ```content``` array of ```RCheckout``` models
-    * Returns: none
-    * Roll: Scouter
+    * Returns: nothing
+    * Used by: Roblu Scouter
 * ```GET /checkouts/pullCheckouts```
-    * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
-    * Returns: Array checkouts models
-    * Roll: Scouter
+    * Parameters:
+        * ```code``` - The team code, for authentication
+        * ```teamNumber``` - If the team has opted in, the teamNumber may be used to obtain read-only data.
+        * ```pullAll``` - set to true to return all checkouts regardless of timestamp
+        * ```syncID``` - A serialized array of checkout ID and their corresponding timestamp (the last time they were pulled). Look [here](https://github.com/wdavies973/RobluScouter/blob/8ea6a25a9fa98f1be828e74d4599335c7d136809/app/src/main/java/com/cpjd/robluscouter/sync/SyncHelper.java#L211) for the proper serialization technique. 
+    * [Example return](https://pastebin.com/rF2sTtFA)
+    * Used by: Roblu Scouter
 * ```GET /checkouts/pullCompletedCheckouts```
     * Parameters: ```code```, ```time``` (the last successful timestamp pull, so the server knows which checkouts have been updated since the last check-in with the client)
     * Returns: Array checkouts with status (3, "completed")
@@ -66,6 +70,10 @@ General parameter and miscellaneous definitions:
 * ```GET /admin/regenerateCode```
     * Parameters: ```auth```, ```officialName```, ```ownerEmail```
     * Returns: new team code
+
+# Examples of raw JSON response
+* [RForm](https://pastebin.com/UrJ4zQd8)
+* [RCheckout](https://pastebin.com/X2rdNR3V)
 
 
     
