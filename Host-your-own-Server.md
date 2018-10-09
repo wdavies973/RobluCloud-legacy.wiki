@@ -72,3 +72,30 @@ API to make any requests in the ```AdminRequest``` class
     * Make sure to stop the server: ```sudo pm2 kill```
     * ```cd RobluCloud```
     * ```sudo git pull```
+### Troubleshooting
+Roblu Cloud - General solutions
+Try deleting the production database and recreating it
+cd RobluCloud
+sudo su postgres
+psql
+drop database production_database;
+create database production_database;
+exit
+sudo sails lift
+If your admin auth code doesn’t work
+cd RobluCloud
+sudo su postgres
+psql
+\connect production_database;
+INSERT INTO admin (auth) VALUES ('auth-string');
+exit
+Can’t create a team with API, try a local INSERT
+cd RobluCloud
+sudo su postgres
+psql
+\connect production_database;
+INSERT INTO teams (official_team_name, owner_email, secret, code) VALUES (‘name’, ‘email’, ‘secret’, ‘code’);
+Restore / Backup database
+Backup: pg_dumpall > all.sql
+Restore: psql -f all.sql
+
