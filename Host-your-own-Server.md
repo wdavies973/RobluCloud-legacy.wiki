@@ -92,8 +92,8 @@ API to make any requests in the ```AdminRequest``` class
      * ```cd RobluCloud```
      * ```sudo su postgres```
      * ```psql```
-     * ```\connect production_database;
-     (INSERT INTO teams (official_team_name, owner_email, secret, code) VALUES (‘name’, ‘email’, ‘secret’, ‘code’);```
+     * ```\connect production_database;```
+     * ```(INSERT INTO teams (official_team_name, owner_email, secret, code) VALUES (‘name’, ‘email’, ‘secret’, ‘code’);```
 * Restore / Backup database
      * ```Backup: pg_dumpall > all.sql```
      * ```Restore: psql -f all.sql```
