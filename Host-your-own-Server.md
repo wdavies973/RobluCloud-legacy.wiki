@@ -11,7 +11,7 @@ If you're doing anything special, you may find this Java API useful: https://git
 ### Installation
 * Use PuTTTY to SSH into your server. If you don't know how to do this, check out a tutorial.
 * Make sure git is installed: ```sudo apt-get install git```
-* Clone RobluCloud: ```git clone https://github.com/wdavies973/RobluCloud```
+* Clone RobluCloud: ```git clone https://github.com/wdavies973/RobluCloud-legacy```
 * Enter the following commands:
     * ```cd RobluCloud``` This is of critical importance, ALWAYS stay in this directory
     * ```sudo apt-get update```
@@ -31,9 +31,11 @@ If you're doing anything special, you may find this Java API useful: https://git
     * ```\q``` to exit postgres
     * ```exit``` to return to main user
 * Install the following Node models:
-    * ```sudo apt-get install npm```
+    * ```sudo apt install npm```
+    * ```npm install -g npm```
     * ```sudo npm install pm2 -g```
-    * ```sudo npm -g install sails```
+    * ```sudo npm install sails -g```
+    * If you get the "Unexpected token } in JSON", type ```rm package-lock.json```
     * ```sudo npm install asyncawait --save```
     * ```sudo npm install bcrypt-nodejs --save```
     * ```sudo npm install ejs --save```
